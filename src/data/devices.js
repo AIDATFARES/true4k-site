@@ -1,0 +1,118 @@
+/**
+ * Supported devices.
+ * True4K plays inside player apps: a device is listed as supported when a
+ * compatible player exists for it. `supported: false` hides it site-wide.
+ */
+export const devices = [
+  {
+    slug: 'firestick',
+    name: 'Amazon Fire TV & Firestick',
+    short: 'Firestick',
+    seoName: 'Firestick & Fire TV',
+    group: 'tv',
+    icon: 'stick',
+    store: 'Amazon Appstore',
+    summary: 'Plug the stick into an HDMI socket, download a player from the Amazon Appstore and enter your [Xtream or M3U login](/support/getting-started/#login-types). It is the cheapest way to add IPTV to an ordinary TV.',
+    supported: true,
+  },
+  {
+    slug: 'android-tv',
+    name: 'Android TV & Google TV',
+    short: 'Android TV',
+    group: 'tv',
+    icon: 'tv',
+    store: 'Google Play Store',
+    summary: 'Sony, TCL, Hisense, Philips, Chromecast with Google TV and NVIDIA Shield all fetch players from Google Play, the same store your [Android phone](/installation/android/) uses.',
+    supported: true,
+  },
+  {
+    slug: 'samsung-tv',
+    name: 'Samsung Smart TV',
+    short: 'Samsung TV',
+    group: 'tv',
+    icon: 'tv',
+    store: 'Samsung Apps (Smart Hub)',
+    summary: 'Most Tizen models need nothing extra. Pick a player in Samsung Apps and sign in. [LG TVs](/installation/lg-tv/) follow almost the same route.',
+    supported: true,
+  },
+  {
+    slug: 'lg-tv',
+    name: 'LG Smart TV',
+    short: 'LG TV',
+    group: 'tv',
+    icon: 'tv',
+    store: 'LG Content Store',
+    summary: 'A webOS TV installs a player from the LG Content Store and streams True4K with no box, much like a [Samsung set](/installation/samsung-tv/).',
+    supported: true,
+  },
+  {
+    slug: 'apple-tv',
+    name: 'Apple TV',
+    short: 'Apple TV',
+    group: 'tv',
+    icon: 'box',
+    store: 'App Store',
+    summary: 'Good tvOS players plus the Siri Remote give a clean living-room set-up, and many of the same apps also run on [iPhone and iPad](/installation/iphone/).',
+    supported: true,
+  },
+  {
+    slug: 'mag',
+    name: 'MAG set-top boxes',
+    short: 'MAG box',
+    seoName: 'MAG Box',
+    group: 'tv',
+    icon: 'box',
+    store: null,
+    summary: 'No app is needed. Send us the MAC address from the sticker and type the portal address into the box. The [login types article](/support/getting-started/#login-types) explains portals.',
+    supported: true,
+  },
+  {
+    slug: 'iphone',
+    name: 'iPhone & iPad',
+    short: 'iPhone & iPad',
+    group: 'mobile',
+    icon: 'phone',
+    store: 'App Store',
+    summary: 'Watch on iOS and iPadOS wherever you are, then send the picture to a big screen with [Apple TV](/installation/apple-tv/) or AirPlay when you are home.',
+    supported: true,
+  },
+  {
+    slug: 'android',
+    name: 'Android phones & tablets',
+    short: 'Android mobile',
+    seoName: 'Android Phone & Tablet',
+    group: 'mobile',
+    icon: 'tablet',
+    store: 'Google Play Store',
+    summary: 'Galaxy, Pixel, Xiaomi and other Android devices use the players that [Android TV](/installation/android-tv/) uses, so one login covers both.',
+    supported: true,
+  },
+  {
+    slug: 'windows',
+    name: 'Windows PC',
+    short: 'Windows',
+    group: 'computer',
+    icon: 'laptop',
+    store: 'Microsoft Store',
+    summary: 'Watch at your desk with a Microsoft Store player, or load your [M3U playlist](/support/getting-started/#login-types) into a desktop player such as VLC.',
+    supported: true,
+  },
+  {
+    slug: 'mac',
+    name: 'Mac',
+    short: 'Mac',
+    group: 'computer',
+    icon: 'laptop',
+    store: 'Mac App Store',
+    summary: 'A MacBook or iMac can use a Mac App Store player or VLC, the same approach as on [Windows](/installation/windows/).',
+    supported: true,
+  },
+];
+
+export const deviceGroups = [
+  { id: 'tv', label: 'TVs, sticks and set-top boxes' },
+  { id: 'mobile', label: 'Phones and tablets' },
+  { id: 'computer', label: 'Computers' },
+];
+
+export const supportedDevices = () => devices.filter((d) => d.supported);
